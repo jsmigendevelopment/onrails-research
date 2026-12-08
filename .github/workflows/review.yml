@@ -202,7 +202,7 @@ jobs:
           gh pr view "$PR" --json title,body,author --jq '"Title: \(.title)\nAuthor: \(.author.login)\n\n\(.body)"' > review-input/description.txt
       - name: Claude reviews it
         id: claude
-        uses: anthropics/claude-code-action@eb56b6666facdbd501035f4a0269d8caee2e7a8b # v1.0.289
+        uses: anthropics/claude-code-action@55f40d5a5f8e26ab89392273c9ba4aa91db07a19 # v1.0.295
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ github.token }}
