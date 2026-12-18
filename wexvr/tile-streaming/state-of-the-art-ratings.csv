@@ -1,0 +1,3 @@
+pattern,reference,possible_pairs,complete_pairs,mean_raw,reference_mean_raw,mean_paired_delta,lower,equal,higher
+Pattern6_Center12,Pattern3_Uniform_High,162,159,3.5786,3.7673,-0.1887,58,64,37
+Pattern10_Checkerboard12,Pattern3_Uniform_High,162,158,3.6266,3.7658,-0.1392,46,80,32
