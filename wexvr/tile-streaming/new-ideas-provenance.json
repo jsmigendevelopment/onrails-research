@@ -1,0 +1,68 @@
+{
+  "report": "new-ideas.md",
+  "date_utc": "2026-12-18",
+  "scope": "Local WEXVR research track requested in a separate path. No public dossier, commit or pull request.",
+  "brief": "Investigate new ways to improve quality and reduce delivered bytes on Quest 3 for immersive training. The private brief is omitted.",
+  "hypotheses": [
+    "Author-protected detail in one ordinary video stream may outperform live selection in directed lessons.",
+    "Tour decisions and repeat use may reduce waste.",
+    "On-device AI and 3D scenes need independent tests."
+  ],
+  "notes": "Exact model identifiers, session IDs and effort settings were unavailable in the visible role information. The main session identifies Codex as based on GPT-6. All agents inherited the default selection. The independent checker had a fresh context. The author checked the indexes and additional Mon3tr reference separately. No retail headset or WEXVR production data was available.",
+  "roles": [
+    {
+      "role": "author",
+      "requested": "Synthesize, encode and measure video, model scenarios and verify outputs",
+      "model": "unknown",
+      "effort": "unknown",
+      "session": "unknown",
+      "tool": "Codex",
+      "date": "2026-12-18"
+    },
+    {
+      "role": "device",
+      "requested": "Check XR2, compositor APIs and super-resolution",
+      "model": "unknown",
+      "effort": "unknown",
+      "session": "unknown",
+      "tool": "Codex",
+      "date": "2026-12-18"
+    },
+    {
+      "role": "viewport",
+      "requested": "Review viewport and quality-map research and related prior work",
+      "model": "unknown",
+      "effort": "unknown",
+      "session": "unknown",
+      "tool": "Codex",
+      "date": "2026-12-18"
+    },
+    {
+      "role": "codecs",
+      "requested": "Check neural codecs, Gaussian splats and the two asset headers",
+      "model": "unknown",
+      "effort": "unknown",
+      "session": "unknown",
+      "tool": "Codex",
+      "date": "2026-12-18"
+    },
+    {
+      "role": "patents",
+      "requested": "Screen patent publications and grants, including regional QP",
+      "model": "unknown",
+      "effort": "unknown",
+      "session": "unknown",
+      "tool": "Codex",
+      "date": "2026-12-18"
+    },
+    {
+      "role": "review",
+      "requested": "Independently check the draft, sources, arithmetic and limits",
+      "model": "unknown",
+      "effort": "unknown",
+      "session": "unknown",
+      "tool": "Codex",
+      "date": "2026-12-18"
+    }
+  ]
+}

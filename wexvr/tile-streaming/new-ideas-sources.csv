@@ -1,0 +1,560 @@
+lookup_id,public_url,accessed_utc,http_status,scope
+codecs-Los Angeles.spz,https://raw.githubusercontent.com/meta-quest/Meta-Spatial-SDK-Samples/a969b72da007e008eae92e1327130314e16cb7d9/SplatSample/app/src/main/assets/Los%20Angeles.spz,2026-12-18,206,lookup
+codecs-Menlo Park.spz,https://raw.githubusercontent.com/meta-quest/Meta-Spatial-SDK-Samples/a969b72da007e008eae92e1327130314e16cb7d9/SplatSample/app/src/main/assets/Menlo%20Park.spz,2026-12-18,206,lookup
+codecs-a1,https://arxiv.org/search/?query=Gaussian+splatting+Quest+3&searchtype=all,2026-12-18,200,lookup
+codecs-a10,https://arxiv.org/search/?query=neural+video+compression+NPU&searchtype=all,2026-12-18,200,lookup
+codecs-a11,https://arxiv.org/search/?query=Gaussian+splatting+headset&searchtype=all,2026-12-18,200,lookup
+codecs-a12,https://arxiv.org/search/?query=DCVC+mobile&searchtype=all,2026-12-18,200,lookup
+codecs-a2,https://arxiv.org/search/?query=mobile+neural+video+compression&searchtype=all,2026-12-18,200,lookup
+codecs-a3,https://api.openalex.org/works?search=neural%20video%20compression%20mobile&filter=from_publication_date:2025-01-01,2026-12-18,200,lookup
+codecs-a4,https://html.duckduckgo.com/html/?q=%22Gaussian+splatting%22+%22Quest+3%22,2026-12-18,202,BLOCKED
+codecs-a5,https://search.yahoo.com/search?p=%22Gaussian+splatting%22+%22Quest+3%22,2026-12-18,500,request failure
+codecs-a6,https://search.brave.com/search?q=%22Gaussian+splatting%22+%22Quest+3%22,2026-12-18,429,BLOCKED
+codecs-a7,https://www.google.com/search?q=%22Gaussian+splatting%22+%22Quest+3%22,2026-12-18,200,lookup
+codecs-a8,https://arxiv.org/search/?query=gaussian+splatting+virtual+reality&searchtype=all,2026-12-18,200,lookup
+codecs-a9,https://arxiv.org/search/?query=Quest+3+video+codec&searchtype=all,2026-12-18,200,lookup
+codecs-d1,https://arxiv.org/abs/2502.20762,2026-12-18,200,lookup
+codecs-d2,https://github.com/microsoft/DCVC,2026-12-18,200,lookup
+codecs-d3,https://arxiv.org/pdf/2502.20762,2026-12-18,200,lookup
+codecs-d4,https://arxiv.org/pdf/2606.04410,2026-12-18,200,lookup
+codecs-d5,https://arxiv.org/pdf/2606.28027,2026-12-18,200,lookup
+codecs-d6,https://arxiv.org/pdf/2310.01258,2026-12-18,200,lookup
+codecs-dy1,https://arxiv.org/pdf/2512.20943,2026-12-18,200,lookup
+codecs-dy2,https://arxiv.org/pdf/2605.11427,2026-12-18,200,lookup
+codecs-dy3,https://arxiv.org/pdf/2606.05650,2026-12-18,200,lookup
+codecs-g1,https://arxiv.org/pdf/2610.26338,2026-12-18,200,lookup
+codecs-g2,https://arxiv.org/pdf/2607.20325,2026-12-18,200,lookup
+codecs-g3,https://arxiv.org/pdf/2601.19310,2026-12-18,200,lookup
+codecs-g4,https://arxiv.org/pdf/2504.05517,2026-12-18,200,lookup
+codecs-g5,https://arxiv.org/pdf/2508.20080,2026-12-18,200,lookup
+codecs-hy1,https://arxiv.org/search/?query=Gaussian+splatting+panoramic+background&searchtype=all,2026-12-18,200,lookup
+codecs-hy2,https://arxiv.org/search/?query=360+video+gaussian+splatting+hybrid&searchtype=all,2026-12-18,200,lookup
+codecs-hy3,https://arxiv.org/search/?query=dynamic+gaussian+splatting+streaming+VR&searchtype=all,2026-12-18,200,lookup
+codecs-hy4,https://arxiv.org/search/?query=Gaussian+splatting+360+video+6DoF&searchtype=all,2026-12-18,200,lookup
+codecs-hy5,https://arxiv.org/pdf/2610.37172,2026-12-18,200,lookup
+codecs-hy6,https://arxiv.org/search/?query=dynamic+gaussian+splatting+streaming&searchtype=all,2026-12-18,200,lookup
+codecs-hy7,https://arxiv.org/search/?query=4DGS+streaming&searchtype=all,2026-12-18,200,lookup
+codecs-hy8,https://arxiv.org/pdf/2601.07518,2026-12-18,200,lookup
+codecs-m1,https://www.mpeg.org/standards/explorations/,2026-12-18,200,lookup
+codecs-m10,https://www.itu.int/rec/T-REC-H.266,2026-12-18,200,lookup
+codecs-m11,https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_gaussian_splatting,2026-12-18,200,lookup
+codecs-m12,https://www.mpeg.org/,2026-12-18,200,lookup
+codecs-m13,https://www.mpeg.org/explorations/,2026-12-18,200,lookup
+codecs-m14,https://www.mpeg.org/calls/,2026-12-18,404,HTTP 404
+codecs-m15,https://www.mpeg.org/workshop-on-future-video-coding-advanced-signal-processing-ai-and-standards/,2026-12-18,200,lookup
+codecs-m16,https://www.mpeg.org/wp-sitemap-posts-post-1.xml,2026-12-18,200,lookup
+codecs-m17,https://www.mpeg.org/wp-sitemap-posts-page-1.xml,2026-12-18,200,lookup
+codecs-m18,https://www.itu.int/rec/T-REC-H.274-202601-I/en,2026-12-18,200,lookup
+codecs-m19,https://www.itu.int/rec/T-REC-H.274-202601-I,2026-12-18,200,lookup
+codecs-m2,https://www.mpeg.org/sitemap.xml,2026-12-18,200,lookup
+codecs-m20,https://www.mpeg.org/standards/MPEG-I/12/,2026-12-18,200,lookup
+codecs-m21,https://jpeg.org/jpegai/,2026-12-18,200,lookup
+codecs-m22,https://www.mpeg.org/structure/jvet/,2026-12-18,200,lookup
+codecs-m23,https://raw.githubusercontent.com/KhronosGroup/glTF/main/extensions/2.0/Khronos/KHR_gaussian_splatting/README.md,2026-12-18,200,lookup
+codecs-m24,https://www.itu.int/en/ITU-T/studygroups/2025-2028/21/Pages/jvet.aspx,2026-12-18,404,HTTP 404
+codecs-m25,https://www.itu.int/en/ITU-T/studygroups/2025-2028/21/video/Pages/jvet.aspx,2026-12-18,200,lookup
+codecs-m26,https://www.itu.int/dms_pubrec/itu-t/rec/h/T-REC-H.274-202601-I!!TOC-HTM-E.htm,2026-12-18,200,lookup
+codecs-m27,https://www.itu.int/dms_pubrec/itu-t/rec/h/T-REC-H.274-202601-I!!SUM-HTM-E.htm,2026-12-18,200,lookup
+codecs-m28,https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-H.274-202601-I!!PDF-E&type=items,2026-12-18,200,lookup
+codecs-m29,https://api.github.com/repos/KhronosGroup/glTF/commits?path=extensions%2F2.0%2FKhronos%2FKHR_gaussian_splatting%2FREADME.md&per_page=8,2026-12-18,200,lookup
+codecs-m3,https://www.mpeg.org/standards/MPEG-AI/,2026-12-18,200,lookup
+codecs-m30,https://www.khronos.org/news/press/khronos-ratifies-gltf-gaussian-splatting-extension,2026-12-18,404,HTTP 404
+codecs-m31,https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_gaussian_splatting/README.md,2026-12-18,200,lookup
+codecs-m32,https://github.com/KhronosGroup/glTF/blob/521a91d491f02bb7db7d445b35f591d09d2a64ce/extensions/2.0/Khronos/KHR_gaussian_splatting/README.md,2026-12-18,200,lookup
+codecs-m4,https://www.mpeg.org/standards/MPEG-I/,2026-12-18,200,lookup
+codecs-m5,https://www.itu.int/rec/T-REC-H.274,2026-12-18,200,lookup
+codecs-m6,https://www.itu.int/rec/T-REC-H.273,2026-12-18,200,lookup
+codecs-m7,https://www.mpeg.org/standards/MPEG-VCM/,2026-12-18,200,lookup
+codecs-m8,https://www.itu.int/en/ITU-T/studygroups/2025-2028/16/Pages/jvet.aspx,2026-12-18,404,HTTP 404
+codecs-m9,https://jvet.hhi.fraunhofer.de/,2026-12-18,503,request failure
+codecs-p1,https://blog.playcanvas.com/playcanvas-adopts-sog-for-3dgs-compression/,2026-12-18,404,HTTP 404
+codecs-p10,https://developer.android.com/media/platform/supported-formats,2026-12-18,200,lookup
+codecs-p11,https://blog.playcanvas.com/playcanvas-adopts-sogs-for-20x-3dgs-compression/,2026-12-18,200,lookup
+codecs-p12,https://blog.playcanvas.com/playcanvas-open-sources-sog-format-for-gaussian-splatting/,2026-12-18,200,lookup
+codecs-p13,https://blog.playcanvas.com/new-in-supersplat-walk-mode-streamed-lod-and-easy-upload/,2026-12-18,200,lookup
+codecs-p14,https://blog.playcanvas.com/new-in-supersplat-webgpu-and-streaming-bring-huge-performance-wins/,2026-12-18,200,lookup
+codecs-p15,https://blog.playcanvas.com/new-in-supersplat-follow-creators-a-new-home-page-and-enhanced-xr-mode/,2026-12-18,200,lookup
+codecs-p2,https://blog.playcanvas.com/sog-format/,2026-12-18,404,HTTP 404
+codecs-p3,https://developer.playcanvas.com/user-manual/gaussian-splatting/,2026-12-18,200,lookup
+codecs-p4,https://github.com/nianticlabs/spz,2026-12-18,200,lookup
+codecs-p5,https://www.khronos.org/news/press/khronos-releases-gltf-extension-for-3d-gaussian-splatting,2026-12-18,404,HTTP 404
+codecs-p6,https://blog.playcanvas.com/sitemap.xml,2026-12-18,200,lookup
+codecs-p7,https://sparkjs.dev/,2026-12-18,200,lookup
+codecs-p8,https://developer.android.com/reference/android/media/MediaFormat,2026-12-18,200,lookup
+codecs-p9,https://developer.android.com/media/media3/exoplayer/supported-formats,2026-12-18,200,lookup
+codecs-s1,https://www.bing.com/search?q=%22neural+video+codec%22+NPU+mobile+real+time,2026-12-18,200,lookup
+codecs-s10,https://arxiv.org/search/?query=neural+video+compression+snapdragon&searchtype=all,2026-12-18,200,lookup
+codecs-s2,https://www.bing.com/search?q=%22Quest+3%22+%22Gaussian+Splatting%22+2026+FPS+VR+mobile+viewer,2026-12-18,200,lookup
+codecs-s3,https://www.bing.com/search?q=%22Quest+3%22+%22Neural+Video%22+decoder+real+time,2026-12-18,200,lookup
+codecs-s4,https://www.bing.com/search?q=%22DCVC-RT%22+mobile+video+codec+NPU+Qualcomm,2026-12-18,200,lookup
+codecs-s5,https://www.bing.com/search?q=%22Quest+3%22+Gaussian+Splatting+Meta+Hyperscape+stream+bandwidth,2026-12-18,200,lookup
+codecs-s6,https://arxiv.org/search/?query=%22Quest+3%22+%22neural+video%22&searchtype=all,2026-12-18,200,lookup
+codecs-s7,https://arxiv.org/search/?query=%22XR2%22+%22neural+video%22&searchtype=all,2026-12-18,200,lookup
+codecs-s8,https://arxiv.org/search/?query=DCVC+VR&searchtype=all,2026-12-18,200,lookup
+codecs-s9,https://arxiv.org/search/?query=DCVC+Android&searchtype=all,2026-12-18,200,lookup
+codecs-sp1,https://api.github.com/repos/nianticlabs/spz/commits?path=README.md&per_page=20,2026-12-18,200,lookup
+codecs-sp2,https://api.github.com/repos/nianticlabs/spz/tags,2026-12-18,200,lookup
+codecs-sp3,https://raw.githubusercontent.com/nianticlabs/spz/v2.1.0/README.md,2026-12-18,200,lookup
+codecs-sp4,https://raw.githubusercontent.com/nianticlabs/spz/ef094fd1a96ca6ff414d72d7904ee4f4f6d97be9/README.md,2026-12-18,200,lookup
+codecs-x1,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-overview/,2026-12-18,200,lookup
+codecs-x10,https://raw.githubusercontent.com/meta-quest/Meta-Spatial-SDK-Samples/main/SplatSample/README.md,2026-12-18,200,lookup
+codecs-x11,https://api.github.com/repos/meta-quest/Meta-Spatial-SDK-Samples/commits?path=SplatSample/README.md&per_page=5,2026-12-18,200,lookup
+codecs-x12,https://raw.githubusercontent.com/meta-quest/Meta-Spatial-SDK-Samples/main/SplatSample/app/build.gradle.kts,2026-12-18,200,lookup
+codecs-x13,https://api.github.com/repos/meta-quest/Meta-Spatial-SDK-Samples/commits/a969b72da007e008eae92e1327130314e16cb7d9,2026-12-18,200,lookup
+codecs-x14,https://raw.githubusercontent.com/meta-quest/Meta-Spatial-SDK-Samples/a969b72da007e008eae92e1327130314e16cb7d9/SplatSample/app/src/main/java/com/meta/spatial/samples/splatsample/SplatSampleActivity.kt,2026-12-18,200,lookup
+codecs-x15,https://raw.githubusercontent.com/meta-quest/Meta-Spatial-SDK-Samples/a969b72da007e008eae92e1327130314e16cb7d9/SplatSample/gradle/libs.versions.toml,2026-12-18,200,lookup
+codecs-x16,https://github.com/meta-quest/Meta-Spatial-SDK-Samples/tree/a969b72da007e008eae92e1327130314e16cb7d9/SplatSample,2026-12-18,200,lookup
+codecs-x17,https://api.github.com/repos/meta-quest/Meta-Spatial-SDK-Samples/contents/SplatSample/app/src/main/assets?ref=a969b72da007e008eae92e1327130314e16cb7d9,2026-12-18,200,lookup
+codecs-x18,https://api.github.com/repos/meta-quest/Meta-Spatial-SDK-Samples/commits?path=SplatSample/app/src/main/java/com/meta/spatial/samples/splatsample/SplatSampleActivity.kt&per_page=5,2026-12-18,200,lookup
+codecs-x19,https://developers.meta.com/vr/documentation/android-apps/media-requirements,2026-12-18,200,lookup
+codecs-x2,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-changelog/,2026-12-18,404,HTTP 404
+codecs-x20,https://developers.meta.com/vr/reference/spatial-sdk/v0.15.0/,2026-12-18,200,lookup
+codecs-x21,https://api.github.com/repos/sparkjsdev/spark/releases/latest,2026-12-18,200,lookup
+codecs-x22,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-splats/,2026-12-18,200,lookup
+codecs-x23,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-sample-gaussiansplat/,2026-12-18,200,lookup
+codecs-x24,https://developers.meta.com/vr/reference/spatial-sdk/v0.15.0/com_meta_spatial_splat_splatformat/,2026-12-18,200,lookup
+codecs-x25,https://developers.meta.com/vr/reference/spatial-sdk/v0.15.0/com_meta_spatial_splat_splatfeature/,2026-12-18,200,lookup
+codecs-x26,https://developers.meta.com/vr/blog/vr-image-quality-meta-quest-super-resolution/,2026-12-18,200,lookup
+codecs-x27,https://github.com/sparkjsdev/spark/releases/tag/v2.4.0,2026-12-18,200,lookup
+codecs-x3,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-gaussian-splatting/,2026-12-18,404,HTTP 404
+codecs-x4,https://developer.oculus.com/sitemap.xml,2026-12-18,404,HTTP 404
+codecs-x5,https://developers.meta.com/sitemap.xml,2026-12-18,200,lookup
+codecs-x6,https://developers.meta.com/horizon/sitemap.xml,2026-12-18,200,lookup
+codecs-x7,https://github.com/meta-quest/Meta-Spatial-SDK-Samples,2026-12-18,200,lookup
+codecs-x8,https://api.github.com/repos/meta-quest/Meta-Spatial-SDK-Samples/git/trees/main?recursive=1,2026-12-18,200,lookup
+codecs-x9,https://www.meta.com/experiences/meta-hyperscape-capture/8761817383910628/,2026-12-18,200,lookup
+device-c0,https://raw.githubusercontent.com/zerochocobo/Thru3D-Media-Server/master/README.md,2026-12-18,200,lookup
+device-c1,https://raw.githubusercontent.com/freeKC/Immuch360/immuch360/README.md,2026-12-18,200,lookup
+device-c2,https://raw.githubusercontent.com/dtaddis/vuze-remaster-stitcher/master/README.md,2026-12-18,200,lookup
+device-c3,https://raw.githubusercontent.com/derallo/GTASiXty/main/README.md,2026-12-18,200,lookup
+device-c4,https://raw.githubusercontent.com/fbee3157/daydream-local-ai/main/README.md,2026-12-18,200,lookup
+device-gh1,https://raw.githubusercontent.com/meta-quest/Meta-Spatial-SDK-Samples/main/README.md,2026-12-18,200,lookup
+device-gh2,https://raw.githubusercontent.com/SnapdragonStudios/snapdragon-gsr/main/README.md,2026-12-18,200,lookup
+device-gh3,https://raw.githubusercontent.com/quic/snapdragon-gsr/main/README.md,2026-12-18,200,lookup
+device-gh4,https://raw.githubusercontent.com/SnapdragonStudios/snapdragon-gsr/main/sgsr/v2/README.md,2026-12-18,200,lookup
+device-gh5,https://raw.githubusercontent.com/meta-quest/Meta-Spatial-SDK-Samples/main/PremiumMediaSample/README.md,2026-12-18,200,lookup
+device-gh6,https://api.github.com/repos/meta-quest/Meta-Spatial-SDK-Samples/git/trees/main?recursive=1,2026-12-18,200,lookup
+device-gh7,https://raw.githubusercontent.com/meta-quest/Meta-Spatial-SDK-Samples/main/PremiumMediaSample/app/src/main/java/com/meta/spatial/samples/premiummediasample/entities/ExoVideoEntity.kt,2026-12-18,200,lookup
+device-gh8,https://api.github.com/repos/meta-quest/Meta-Spatial-SDK-Samples/commits/main,2026-12-18,200,lookup
+device-gh9,https://api.github.com/repos/SnapdragonStudios/snapdragon-gsr/commits/main,2026-12-18,200,lookup
+device-meta1,https://developers.meta.com/horizon/documentation/spatial-sdk/,2026-12-18,200,lookup
+device-meta10,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-2dpanel-resolution/,2026-12-18,200,lookup
+device-meta11,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/os-compositor-layers/,2026-12-18,200,lookup
+device-meta12,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-media-playback/,2026-12-18,200,lookup
+device-meta13,https://developers.meta.com/vr/,2026-12-18,200,lookup
+device-meta14,https://developers.meta.com/sitemap.xml,2026-12-18,200,lookup
+device-meta15,https://developers.meta.com/vr/sitemap.xml,2026-12-18,404,HTTP 404
+device-meta16,https://developers.meta.com/vr/documentation/unity/unity-ovr-overlay/,2026-12-18,404,HTTP 404
+device-meta17,https://developers.meta.com/vr/documentation/native/android/mobile-openxr/,2026-12-18,200,lookup
+device-meta18,https://developers.meta.com/vr/documentation/native/android/mobile-optimizing/,2026-12-18,404,HTTP 404
+device-meta19,https://www.meta.com/quest/quest-3/,2026-12-18,200,lookup
+device-meta2,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-media/,2026-12-18,404,HTTP 404
+device-meta20,https://www.meta.com/quest/quest-3/specs/,2026-12-18,404,HTTP 404
+device-meta21,https://developers.meta.com/vr/documentation/native/android/mobile-openxr-composition-layer-filtering/,2026-12-18,200,lookup
+device-meta22,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/os-cpu-gpu-levels/,2026-12-18,200,lookup
+device-meta23,https://developers.meta.com/vr/blog/vr-image-quality-meta-quest-super-resolution/,2026-12-18,200,lookup
+device-meta24,https://developers.meta.com/vr/documentation/unity/unity-ai-unity-inference-engine/,2026-12-18,200,lookup
+device-meta25,https://developers.meta.com/vr/blog/start-developing-Meta-Quest-3-tips-performance-mixed-reality/,2026-12-18,200,lookup
+device-meta26,https://developers.meta.com/vr/blog/optimizing-for-success-meta-quest-3-gdc/,2026-12-18,200,lookup
+device-meta27,https://developers.meta.com/vr/blog/build-the-next-generation-of-vr-mr-with-meta-quest-3/,2026-12-18,200,lookup
+device-meta28,https://developers.meta.com/vr/discover/devices/,2026-12-18,200,lookup
+device-meta29,https://developers.meta.com/vr/reference/spatial-sdk/v0.15.0/com_meta_spatial_runtime_layerfilters/,2026-12-18,200,lookup
+device-meta3,https://developers.meta.com/horizon/documentation/native/android/mobile-openxr-composition-layer-settings/,2026-12-18,404,HTTP 404
+device-meta30,https://developers.meta.com/vr/reference/spatial-sdk/v0.15.0/com_meta_spatial_toolkit_mediapanelrenderoptions/,2026-12-18,200,lookup
+device-meta31,https://developers.meta.com/vr/reference/spatial-sdk/v0.15.0/com_meta_spatial_runtime_equirectlayerconfig/,2026-12-18,200,lookup
+device-meta32,https://developers.meta.com/vr/reference/spatial-sdk/v0.15.0/com_meta_spatial_runtime_layerconfig/,2026-12-18,200,lookup
+device-meta33,https://developers.meta.com/vr/reference/spatial-sdk/v0.15.0/com_meta_spatial_toolkit_videosurfacepanelregistration/,2026-12-18,200,lookup
+device-meta4,https://developers.meta.com/horizon/documentation/unity/unity-layer-sharpening/,2026-12-18,404,HTTP 404
+device-meta5,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-panels/,2026-12-18,404,HTTP 404
+device-meta6,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-samples/,2026-12-18,404,HTTP 404
+device-meta7,https://developers.meta.com/vr/documentation/android-apps/media-requirements/,2026-12-18,200,lookup
+device-meta8,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-2dpanel/,2026-12-18,200,lookup
+device-meta9,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-2dpanel-layers/,2026-12-18,200,lookup
+device-p1,https://www.hereSphere.com/,2026-12-18,200,lookup
+device-p10,https://www.virtualdesktop.net/sitemap.xml,2026-12-18,403,BLOCKED
+device-p11,https://api.github.com/search/repositories?q=%22Quest+3%22+NPU,2026-12-18,200,lookup
+device-p12,https://api.github.com/search/repositories?q=%22Quest+3%22+QNN,2026-12-18,200,lookup
+device-p13,https://api.github.com/search/repositories?q=Quest+3+%22super+resolution%22,2026-12-18,200,lookup
+device-p14,https://heresphere.com/faq/,2026-12-18,200,lookup
+device-p15,https://moonvrplayer.com/blogs,2026-12-18,200,lookup
+device-p16,https://www.4xvr.net/faq/,2026-12-18,200,lookup
+device-p17,https://www.vrdesktop.net/,2026-12-18,200,lookup
+device-p18,https://api.github.com/repos/guygodin/VirtualDesktop/releases,2026-12-18,200,lookup
+device-p19,https://api.github.com/search/issues?q=%22Quest+3%22+%22QNN%22,2026-12-18,422,request failure
+device-p2,https://skybox.xyz/,2026-12-18,200,lookup
+device-p20,https://api.github.com/search/issues?q=%22Meta+Quest+3%22+%22NPU%22+%22Hexagon%22,2026-12-18,422,request failure
+device-p21,https://api.github.com/search/issues?q=%22Quest+3%22+%22super+resolution%22+%22video%22,2026-12-18,422,request failure
+device-p22,https://forum.skybox.xyz/,2026-12-18,200,lookup
+device-p23,https://heresphere.itch.io/heresphere-vr-video-player-quest-2/devlog,2026-12-18,200,lookup
+device-p24,https://api.github.com/search/issues?q=is%3Aissue+%22Quest+3%22+%22QNN%22,2026-12-18,200,lookup
+device-p25,https://api.github.com/search/issues?q=is%3Aissue+%22Meta+Quest+3%22+%22NPU%22+%22Hexagon%22,2026-12-18,200,lookup
+device-p26,https://api.github.com/search/issues?q=is%3Aissue+%22Quest+3%22+%22super+resolution%22+%22video%22,2026-12-18,200,lookup
+device-p27,https://api.github.com/search/issues?q=is%3Aissue+%22XR2+Gen+2%22+%22QNN%22,2026-12-18,200,lookup
+device-p28,https://api.github.com/search/issues?q=is%3Aissue+%22Quest+3%22+%22NPU%22,2026-12-18,200,lookup
+device-p29,https://api.github.com/repos/guygodin/VirtualDesktop/releases?per_page=100,2026-12-18,200,lookup
+device-p3,https://www.moonvrplayer.com/,2026-12-18,200,lookup
+device-p30,https://heresphere.itch.io/heresphere-vr-video-player-quest-2/devlog/473049/update-v074-released,2026-12-18,200,lookup
+device-p31,https://api.github.com/repos/pytorch/executorch/issues/20168,2026-12-18,200,lookup
+device-p32,https://api.github.com/repos/pytorch/executorch/issues/20168/comments,2026-12-18,200,lookup
+device-p33,https://api.github.com/search/issues?q=is%3Aissue+SXR2230P+QNN,2026-12-18,200,lookup
+device-p34,https://api.github.com/search/issues?q=is%3Aissue+XR2+NPU+Quest,2026-12-18,200,lookup
+device-p35,https://api.github.com/search/repositories?q=SXR2230P,2026-12-18,200,lookup
+device-p36,https://api.github.com/search/repositories?q=Meta+Quest+NPU+in%3Areadme,2026-12-18,200,lookup
+device-p37,https://api.github.com/search/repositories?q=%22Meta+Quest+3%22+%22qnn%22+in%3Areadme,2026-12-18,200,lookup
+device-p38,https://api.github.com/search/repositories?q=%22Meta+Quest+3%22+%22super+resolution%22+in%3Areadme,2026-12-18,200,lookup
+device-p39,https://raw.githubusercontent.com/pytorch/executorch/main/README.md,2026-12-18,200,lookup
+device-p4,https://4xvr.net/,2026-12-18,200,lookup
+device-p40,https://api.github.com/repos/pytorch/executorch/git/trees/main?recursive=1,2026-12-18,200,lookup
+device-p41,https://api.github.com/repos/pytorch/executorch/commits/main,2026-12-18,200,lookup
+device-p42,https://api.github.com/repos/pytorch/executorch/issues/15387/comments,2026-12-18,200,lookup
+device-p43,https://api.github.com/repos/pytorch/executorch/issues/15387,2026-12-18,200,lookup
+device-p44,https://api.github.com/repos/Ponyu-dev/Unity-Sherpa-ONNX/issues/13/comments,2026-12-18,200,lookup
+device-p45,https://api.github.com/repos/xororz/local-dream/issues/127/comments,2026-12-18,200,lookup
+device-p46,https://raw.githubusercontent.com/TheReal-Flo/RinCast/main/README.md,2026-12-18,200,lookup
+device-p47,https://api.github.com/search/repositories?q=%22Quest+3%22+%22video+super+resolution%22+in%3Areadme,2026-12-18,200,lookup
+device-p48,https://api.github.com/search/repositories?q=%22Quest+3%22+%22QuickSRNet%22+in%3Areadme,2026-12-18,200,lookup
+device-p49,https://api.github.com/search/repositories?q=%22Quest+3%22+%22XR2%22+%22NPU%22+in%3Areadme,2026-12-18,200,lookup
+device-p5,https://www.virtualdesktop.net/,2026-12-18,200,lookup
+device-p6,https://www.hereSphere.com/sitemap.xml,2026-12-18,200,lookup
+device-p7,https://skybox.xyz/sitemap.xml,2026-12-18,200,lookup
+device-p8,https://www.moonvrplayer.com/sitemap.xml,2026-12-18,404,HTTP 404
+device-p9,https://www.4xvr.net/sitemap.xml,2026-12-18,200,lookup
+device-pa1,https://api.openalex.org/works?search=%22Quest+3%22+%22video+super+resolution%22&per-page=10,2026-12-18,200,lookup
+device-pa10,https://dl.acm.org/doi/10.1145/3411763.3451555,2026-12-18,403,BLOCKED
+device-pa11,https://dl.acm.org/doi/pdf/10.1145/3411763.3451555,2026-12-18,403,BLOCKED
+device-pa12,https://pubmed.ncbi.nlm.nih.gov/42932200/,2026-12-18,203,lookup
+device-pa2,https://api.openalex.org/works?search=%22Quest+3%22+%22QuickSRNet%22&per-page=10,2026-12-18,200,lookup
+device-pa3,https://api.openalex.org/works?search=%22Quest+3%22+%22super+resolution%22+360&per-page=10,2026-12-18,200,lookup
+device-pa4,https://api.openalex.org/works?search=%22Quest+3%22+%22NPU%22&per-page=10,2026-12-18,200,lookup
+device-pa5,https://api.openalex.org/works?search=%22XR2+Gen+2%22+%22video+super+resolution%22&per-page=10,2026-12-18,200,lookup
+device-pa6,https://api.openalex.org/works?search=%22Quest+3%22+%22super-resolution%22+%22viewport%22&per-page=10,2026-12-18,200,lookup
+device-pa7,https://api.openalex.org/works?search=%22ShowMeAround%22+Nassani&per-page=8,2026-12-18,200,lookup
+device-pa8,https://api.openalex.org/works/https://doi.org/10.1145/3411763.3451555,2026-12-18,200,lookup
+device-pa9,https://api.crossref.org/works/10.1145/3411763.3451555,2026-12-18,200,lookup
+device-pager1,https://arxiv.org/pdf/2608.05570,2026-12-18,200,lookup
+device-pager2,https://arxiv.org/abs/2608.05570,2026-12-18,200,lookup
+device-pager3,https://arxiv.org/pdf/2509.18929,2026-12-18,200,lookup
+device-pager4,https://arxiv.org/abs/2509.18929,2026-12-18,200,lookup
+device-pager5,https://arxiv.org/pdf/2502.12151,2026-12-18,200,lookup
+device-pager6,https://arxiv.org/abs/2502.12151,2026-12-18,200,lookup
+device-pager7,https://dl.acm.org/doi/10.1145/3721238.3730599,2026-12-18,403,BLOCKED
+device-q01,https://www.bing.com/search?q=Quest+3+XR2+Gen+2+Qualcomm,2026-12-18,200,lookup
+device-q02,https://www.google.com/search?q=Quest+3+XR2+Gen+2+Qualcomm,2026-12-18,200,lookup
+device-q03,https://html.duckduckgo.com/html/?q=Quest+3+XR2+Gen+2+Qualcomm,2026-12-18,202,BLOCKED
+device-q04,https://search.brave.com/search?q=Quest+3+XR2+Gen+2+Qualcomm,2026-12-18,429,BLOCKED
+device-q05,https://www.bing.com/search?q=site%3Adevelopers.meta.com+horizon+spatial+sdk+video+panel+composition+layer+360+media,2026-12-18,200,lookup
+device-q06,https://www.bing.com/search?q=site%3Aqualcomm.com+%22XR2+Gen+2%22+product+brief,2026-12-18,200,lookup
+device-q07,https://www.bing.com/search?q=site%3Aqualcomm.com+%22Snapdragon+Game+Super+Resolution%22+shader,2026-12-18,200,lookup
+device-q08,https://www.bing.com/search?q=site%3Adevelopers.meta.com+%22Quest+3%22+super+resolution+NPU,2026-12-18,200,lookup
+device-q09,https://www.bing.com/search?q=site%3Adevelopers.meta.com+%22Quest+3%22+video+sharpening+8K,2026-12-18,200,lookup
+device-qcom1,https://www.qualcomm.com/products/mobile/snapdragon/xr-vr-ar/snapdragon-xr2-gen-2-platform,2026-12-18,200,lookup
+device-qcom10,https://api.github.com/repos/qualcomm/ai-hub-models/git/trees/v0.69.0?recursive=1,2026-12-18,200,lookup
+device-qcom11,https://api.github.com/repos/qualcomm/ai-hub-models/releases/tags/v0.69.0,2026-12-18,200,lookup
+device-qcom12,https://aihub.qualcomm.com/models/quicksrnetsmall,2026-12-18,200,lookup
+device-qcom13,https://huggingface.co/qualcomm/QuickSRNetSmall,2026-12-18,200,lookup
+device-qcom14,https://raw.githubusercontent.com/qualcomm/ai-hub-models/v0.69.0/src/qai_hub_models/models/quicksrnetsmall/perf.yaml,2026-12-18,200,lookup
+device-qcom15,https://raw.githubusercontent.com/qualcomm/ai-hub-models/v0.69.0/src/qai_hub_models/models/quicksrnetsmall/model.py,2026-12-18,200,lookup
+device-qcom16,https://raw.githubusercontent.com/qualcomm/ai-hub-models/v0.69.0/src/qai_hub_models/models/quicksrnetsmall/README.md,2026-12-18,200,lookup
+device-qcom17,https://raw.githubusercontent.com/qualcomm/ai-hub-models/v0.69.0/src/qai_hub_models/models/real_esrgan_x4plus/perf.yaml,2026-12-18,200,lookup
+device-qcom18,https://raw.githubusercontent.com/qualcomm/ai-hub-models/v0.69.0/src/qai_hub_models/models/templates/super_resolution/model.py,2026-12-18,200,lookup
+device-qcom19,https://raw.githubusercontent.com/qualcomm/ai-hub-models/v0.69.0/src/qai_hub_models/models/quicksrnetsmall/manifest.yaml,2026-12-18,200,lookup
+device-qcom2,https://docs.qualcomm.com/bundle/publicresource/87-71444-1_REV_A_Snapdragon_XR2_Gen_2_Platform_Product_Brief.pdf,2026-12-18,404,HTTP 404
+device-qcom3,https://www.qualcomm.com/news/releases/2023/09/qualcomm-launches-snapdragon-xr2-gen-2-and-snapdragon-ar1-gen-1,2026-12-18,404,HTTP 404
+device-qcom4,https://www.qualcomm.com/news/onq/2023/04/introducing-snapdragon-game-super-resolution,2026-12-18,200,lookup
+device-qcom5,https://aihub.qualcomm.com/models/real_esrgan_x4plus,2026-12-18,200,lookup
+device-qcom6,https://aihub.qualcomm.com/models/quicksrnet_small,2026-12-18,404,HTTP 404
+device-qcom7,https://docs.qualcomm.com/doc/87-73689-1/87-73689-1_REV_A_Snapdragon_XR2_Gen_2_Platform_Product_Brief.pdf,2026-12-18,200,lookup
+device-qcom8,https://aihub.qualcomm.com/models,2026-12-18,200,lookup
+device-qcom9,https://aihub.qualcomm.com/models/real_esrgan_x4plus?domain=Computer+Vision&chipsets=Snapdragon+XR2+Gen+2,2026-12-18,200,lookup
+device-qs1,https://arxiv.org/abs/2303.04336,2026-12-18,200,lookup
+device-qs2,https://arxiv.org/pdf/2303.04336,2026-12-18,200,lookup
+device-xr1,https://registry.khronos.org/OpenXR/specs/1.1/man/html/XR_FB_composition_layer_settings.html,2026-12-18,200,lookup
+device-xr2,https://raw.githubusercontent.com/KhronosGroup/OpenXR-Docs/main/specification/sources/chapters/extensions/fb/fb_composition_layer_settings.adoc,2026-12-18,200,lookup
+link-1,https://arxiv.org/pdf/1609.08042v2,2026-12-18,200,cited URL recheck
+link-10,https://arxiv.org/pdf/2512.20093v1,2026-12-18,200,cited URL recheck
+link-11,https://arxiv.org/pdf/2606.04410v1,2026-12-18,200,cited URL recheck
+link-12,https://arxiv.org/pdf/2606.28027v2,2026-12-18,200,cited URL recheck
+link-13,https://arxiv.org/pdf/2608.05570v1,2026-12-18,200,cited URL recheck
+link-14,https://arxiv.org/pdf/2610.26338v1,2026-12-18,200,cited URL recheck
+link-15,https://arxiv.org/pdf/2611.21532v1,2026-12-18,200,cited URL recheck
+link-16,https://blog.playcanvas.com/new-in-supersplat-follow-creators-a-new-home-page-and-enhanced-xr-mode/,2026-12-18,200,cited URL recheck
+link-17,https://developer.android.com/media/media3/exoplayer/dash,2026-12-18,200,cited URL recheck
+link-18,https://developer.android.com/media/media3/exoplayer/downloading-media,2026-12-18,200,cited URL recheck
+link-19,https://developer.android.com/media/media3/exoplayer/preloading-media/preloadmanager/concepts,2026-12-18,200,cited URL recheck
+link-2,https://arxiv.org/pdf/1811.05185v2,2026-12-18,200,cited URL recheck
+link-20,https://developer.android.com/media/media3/exoplayer/supported-formats,2026-12-18,200,cited URL recheck
+link-21,https://developer.android.com/media/media3/exoplayer/track-selection,2026-12-18,200,cited URL recheck
+link-22,https://developer.android.com/reference/android/media/MediaCodecInfo.VideoCapabilities,2026-12-18,200,cited URL recheck
+link-23,https://developer.android.com/reference/androidx/media3/datasource/cache/CacheKeyFactory,2026-12-18,200,cited URL recheck
+link-24,https://developer.android.com/reference/androidx/media3/exoplayer/offline/DownloadRequest,2026-12-18,200,cited URL recheck
+link-25,https://developer.android.com/reference/androidx/media3/exoplayer/trackselection/ExoTrackSelection,2026-12-18,200,cited URL recheck
+link-26,https://developers.meta.com/vr/blog/start-developing-Meta-Quest-3-tips-performance-mixed-reality/,2026-12-18,200,cited URL recheck
+link-27,https://developers.meta.com/vr/blog/vr-image-quality-meta-quest-super-resolution/,2026-12-18,200,cited URL recheck
+link-28,https://developers.meta.com/vr/documentation/android-apps/media-requirements/,2026-12-18,200,cited URL recheck
+link-29,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/os-cpu-gpu-levels/,2026-12-18,200,cited URL recheck
+link-3,https://arxiv.org/pdf/2206.02367v1,2026-12-18,200,cited URL recheck
+link-30,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-media-playback/,2026-12-18,200,cited URL recheck
+link-31,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-sample-gaussiansplat/,2026-12-18,200,cited URL recheck
+link-32,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-splats/,2026-12-18,200,cited URL recheck
+link-33,https://developers.meta.com/vr/documentation/native/android/mobile-openxr-composition-layer-filtering/,2026-12-18,200,cited URL recheck
+link-34,https://developers.meta.com/vr/reference/spatial-sdk/v0.15.0/com_meta_spatial_runtime_layerfilters/,2026-12-18,200,cited URL recheck
+link-35,https://developers.meta.com/vr/reference/spatial-sdk/v0.15.0/com_meta_spatial_toolkit_mediapanelrenderoptions/,2026-12-18,200,cited URL recheck
+link-36,https://docs.cloud.google.com/cdn/docs/logging,2026-12-18,200,cited URL recheck
+link-37,https://docs.cloud.google.com/cdn/docs/using-signed-urls,2026-12-18,200,cited URL recheck
+link-38,https://docs.cloud.google.com/logging/docs/reference/v2/rest/v2/LogEntry,2026-12-18,200,cited URL recheck
+link-39,https://docs.qualcomm.com/doc/87-73689-1/87-73689-1_REV_A_Snapdragon_XR2_Gen_2_Platform_Product_Brief.pdf,2026-12-18,200,cited URL recheck
+link-4,https://arxiv.org/pdf/2303.04336v2,2026-12-18,200,cited URL recheck
+link-40,https://engineering.fb.com/2016/01/21/virtual-reality/next-generation-video-encoding-techniques-for-360-video-and-vr/,2026-12-18,200,cited URL recheck
+link-41,https://ffmpeg.org/doxygen/7.1/libx265_8c_source.html#l00577,2026-12-18,200,cited URL recheck
+link-42,https://ffmpeg.org/doxygen/7.1/vf__addroi_8c_source.html,2026-12-18,200,cited URL recheck
+link-43,https://github.com/SnapdragonStudios/snapdragon-gsr/tree/d926f074bcb9d714e179f1ce0fcb9ee2eeb5074e,2026-12-18,200,cited URL recheck
+link-44,https://github.com/SnapdragonStudios/snapdragon-gsr/tree/d926f074bcb9d714e179f1ce0fcb9ee2eeb5074e/sgsr/v2,2026-12-18,200,cited URL recheck
+link-45,https://github.com/meta-quest/Meta-Spatial-SDK-Samples/tree/a969b72da007e008eae92e1327130314e16cb7d9/SplatSample,2026-12-18,200,cited URL recheck
+link-46,https://github.com/meta-quest/Meta-Spatial-SDK-Samples/tree/a969b72da007e008eae92e1327130314e16cb7d9/SplatSample/app/src/main/assets,2026-12-18,200,cited URL recheck
+link-47,https://github.com/mrdoob/three.js/commit/6f2ec7584e5a6463bf5f99b1a521f16cad432d65,2026-12-18,200,cited URL recheck
+link-48,https://github.com/mrdoob/three.js/commit/d8eb1834450ddc67aadbcb913a4bfd16cadd9143,2026-12-18,200,cited URL recheck
+link-49,https://github.com/nianticlabs/spz/blob/ef094fd1a96ca6ff414d72d7904ee4f4f6d97be9/README.md#header,2026-12-18,200,cited URL recheck
+link-5,https://arxiv.org/pdf/2310.01258v3,2026-12-18,200,cited URL recheck
+link-50,https://github.com/qualcomm/ai-hub-models/blob/v0.69.0/src/qai_hub_models/models/quicksrnetsmall/manifest.yaml,2026-12-18,200,cited URL recheck
+link-51,https://github.com/qualcomm/ai-hub-models/blob/v0.69.0/src/qai_hub_models/models/quicksrnetsmall/perf.yaml#L1916-L1933,2026-12-18,200,cited URL recheck
+link-52,https://github.com/qualcomm/ai-hub-models/releases/tag/v0.69.0,2026-12-18,200,cited URL recheck
+link-53,https://github.com/sparkjsdev/spark/releases/tag/v2.4.0,2026-12-18,200,cited URL recheck
+link-54,https://github.com/ultravideo/kvazaar/releases/tag/v2.3.2,2026-12-18,200,cited URL recheck
+link-55,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12425558,2026-12-18,200,cited URL recheck
+link-56,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12756842,2026-12-18,200,cited URL recheck
+link-57,https://liu.diva-portal.org/smash/get/diva2:975228/FULLTEXT03,2026-12-18,000,recheck timed out after earlier full read
+link-58,https://patentimages.storage.googleapis.com/76/df/f6/080be0beb4517f/US10623736.pdf,2026-12-18,200,cited URL recheck
+link-59,https://patentimages.storage.googleapis.com/7b/7b/5f/cd70bfa3c6aac6/US10958942.pdf,2026-12-18,200,cited URL recheck
+link-6,https://arxiv.org/pdf/2403.02693v1,2026-12-18,200,cited URL recheck
+link-60,https://patentimages.storage.googleapis.com/83/a2/a6/c235dfa4270238/US12096081.pdf,2026-12-18,200,cited URL recheck
+link-61,https://patentimages.storage.googleapis.com/8b/56/a7/063ad41824d342/US11451838.pdf,2026-12-18,200,cited URL recheck
+link-62,https://patentimages.storage.googleapis.com/a0/fc/c4/a625c36a73890d/US20210400322A1.pdf,2026-12-18,200,cited URL recheck
+link-63,https://patentimages.storage.googleapis.com/bd/57/ac/772247b1bbe2e7/US11240465.pdf,2026-12-18,200,cited URL recheck
+link-64,https://patentimages.storage.googleapis.com/d8/c6/f4/55462eccca3234/US11758105.pdf,2026-12-18,200,cited URL recheck
+link-65,https://patentimages.storage.googleapis.com/e9/e4/2b/bf660721d1d8bc/US20220046223A1.pdf,2026-12-18,200,cited URL recheck
+link-66,https://patentimages.storage.googleapis.com/ef/68/1a/7ba2058b022c4a/US12262099.pdf,2026-12-18,200,cited URL recheck
+link-67,https://raw.githubusercontent.com/ultravideo/kvazaar/v2.3.2/README.md,2026-12-18,200,cited URL recheck
+link-68,https://threejs.org/examples/webgl_video_panorama_equirectangular.html,2026-12-18,200,cited URL recheck
+link-69,https://threejs.org/examples/webxr_vr_video.html,2026-12-18,200,cited URL recheck
+link-7,https://arxiv.org/pdf/2502.20762v2,2026-12-18,200,cited URL recheck
+link-70,https://www.itu.int/rec/T-REC-H.274-202601-I/en,2026-12-18,200,cited URL recheck
+link-71,https://www.nature.com/articles/s41598-025-16011-7,2026-12-18,200,cited URL recheck
+link-72,https://www.nature.com/articles/s41598-025-16011-7/tables/1,2026-12-18,200,cited URL recheck
+link-73,https://www.usenix.org/conference/usenixsecurity23/presentation/nair-identification,2026-12-18,200,cited URL recheck
+link-74,https://www.w3.org/TR/media-capabilities/,2026-12-18,200,cited URL recheck
+link-75,https://www.w3.org/TR/media-source-2/,2026-12-18,200,cited URL recheck
+link-76,https://arxiv.org/pdf/2601.07518v1,2026-12-18,200,cited URL recheck
+link-8,https://arxiv.org/pdf/2504.05517v1,2026-12-18,200,cited URL recheck
+link-9,https://arxiv.org/pdf/2508.20080v1,2026-12-18,200,cited URL recheck
+patents-US10157448B2,https://patentimages.storage.googleapis.com/12/0f/b0/7c3634535861d3/US10157448.pdf,2026-12-18,200,lookup
+patents-US10454987B2,https://patentimages.storage.googleapis.com/2f/46/0c/612e30be9c8c0c/US10454987.pdf,2026-12-18,200,lookup
+patents-US10623736B2,https://patentimages.storage.googleapis.com/76/df/f6/080be0beb4517f/US10623736.pdf,2026-12-18,200,lookup
+patents-US10666941B1,https://patentimages.storage.googleapis.com/1d/7e/93/e5426c84cf5982/US10666941.pdf,2026-12-18,200,lookup
+patents-US10712555B2,https://patentimages.storage.googleapis.com/34/21/af/7b370aff7dc8f3/US10712555.pdf,2026-12-18,200,lookup
+patents-US10841566B2,https://patentimages.storage.googleapis.com/ac/ee/7b/b1701da8f0bf55/US10841566.pdf,2026-12-18,200,lookup
+patents-US10958942B2,https://patentimages.storage.googleapis.com/7b/7b/5f/cd70bfa3c6aac6/US10958942.pdf,2026-12-18,200,lookup
+patents-US11153615B2,https://patentimages.storage.googleapis.com/22/51/00/b9c07d81e16cf6/US11153615.pdf,2026-12-18,200,lookup
+patents-US11240465B2,https://patentimages.storage.googleapis.com/bd/57/ac/772247b1bbe2e7/US11240465.pdf,2026-12-18,200,lookup
+patents-US11451838B2,https://patentimages.storage.googleapis.com/8b/56/a7/063ad41824d342/US11451838.pdf,2026-12-18,200,lookup
+patents-US11758105B2,https://patentimages.storage.googleapis.com/d8/c6/f4/55462eccca3234/US11758105.pdf,2026-12-18,200,lookup
+patents-US11778223B2,https://patentimages.storage.googleapis.com/e0/89/5f/e6af0043e796fc/US11778223.pdf,2026-12-18,200,lookup
+patents-US12003692B2,https://patentimages.storage.googleapis.com/80/d7/c2/5eac7be6a04a30/US12003692.pdf,2026-12-18,200,lookup
+patents-US12096081B2,https://patentimages.storage.googleapis.com/83/a2/a6/c235dfa4270238/US12096081.pdf,2026-12-18,200,lookup
+patents-US12262099B1,https://patentimages.storage.googleapis.com/ef/68/1a/7ba2058b022c4a/US12262099.pdf,2026-12-18,200,lookup
+patents-US12425558B2,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12425558,2026-12-18,200,lookup
+patents-US12756842B2,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12756842,2026-12-18,200,lookup
+patents-US20210400322A1,https://patentimages.storage.googleapis.com/a0/fc/c4/a625c36a73890d/US20210400322A1.pdf,2026-12-18,200,lookup
+patents-US20220046223A1,https://patentimages.storage.googleapis.com/e9/e4/2b/bf660721d1d8bc/US20220046223A1.pdf,2026-12-18,200,lookup
+patents-US9781356B1,https://patentimages.storage.googleapis.com/f0/5a/6e/b815664e0242b3/US9781356.pdf,2026-12-18,200,lookup
+patents-ps1,https://patents.google.com/xhr/query?url=q%3Dviewport%2B360%2Bvideo&exp=,2026-12-18,200,lookup
+patents-ps10,https://patents.google.com/patent/US11758105B2/en,2026-12-18,429,BLOCKED
+patents-ps11,https://patents.google.com/patent/US12003692B2/en,2026-12-18,429,BLOCKED
+patents-ps12,https://patents.google.com/patent/US10666941B1/en,2026-12-18,429,BLOCKED
+patents-ps13,https://patents.google.com/patent/US20220046223A1/en,2026-12-18,429,BLOCKED
+patents-ps14,https://patents.google.com/patent/US10623736B2/en,2026-12-18,429,BLOCKED
+patents-ps2,https://www.bing.com/search?q=site%3Apatents.google.com+360+video+viewport+versions+streaming+patent,2026-12-18,200,lookup
+patents-ps22,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522viewport%2522%2B%2522versions%2522%2B%2522quality%2522%2B%2522360%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps23,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522spherical%2Bvideo%2522%2B%2522quality%2522%2B%2522region%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps24,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522viewing%2Bdirections%2522%2B%2522users%2522%2B%2522panoramic%2Bvideo%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps25,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522branching%2522%2B%2522video%2522%2B%2522preloading%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps26,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522video%2522%2B%2522prefetch%2522%2B%2522interactive%2Bvideo%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps27,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522viewport%2522%2B%2522versions%2522%2B%2522quality%2522%2Bvideo%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps28,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522viewport%2522%2B%2522user%2522%2B%2522heatmap%2522%2Bvideo%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps29,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522360%2522%2B%2522region%2Bof%2Binterest%2522%2B%2522quality%2522%2Bvideo%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps3,https://www.google.com/search?q=site%3Apatents.google.com+360+video+viewport+versions+streaming+patent,2026-12-18,200,lookup
+patents-ps30,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522video%2522%2B%2522branches%2522%2B%2522buffering%2522%2B%2522interactive%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps31,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522gaussian%2Bsplats%2522%2B%2522streaming%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps32,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522neural%2Bnetwork%2522%2B%2522super%2Bresolution%2522%2B%2522video%2Bstream%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps33,https://patentimages.storage.googleapis.com/,2026-12-18,403,BLOCKED
+patents-ps35,https://patentimages.storage.googleapis.com/,2026-12-18,403,BLOCKED
+patents-ps37,https://patentimages.storage.googleapis.com/,2026-12-18,403,BLOCKED
+patents-ps4,https://patents.google.com/?q=360+video+viewport+versions+streaming,2026-12-18,200,lookup
+patents-ps43,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522viewport%2522%2B%2522panoramic%2522%2B%2522higher%2Bquality%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,503,request failure
+patents-ps44,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522viewport%2522%2B%2522viewing%2Bhistory%2522%2B%2522video%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,503,request failure
+patents-ps45,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522video%2522%2B%2522saliency%2Bmap%2522%2B%2522quantization%2Bparameter%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,503,request failure
+patents-ps46,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522video%2522%2B%2522heat%2Bmap%2522%2B%2522bit%2Brate%2522%2B%2522user%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,503,request failure
+patents-ps47,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522video%2522%2B%2522user%2522%2B%2522region%2522%2B%2522higher%2Bquality%2522%2B%2522360-degree%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,503,request failure
+patents-ps48,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522viewing%2Bdirection%2522%2B%2522panoramic%2522%2B%2522resolution%2522%2Bvideo%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,503,request failure
+patents-ps49,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522viewport%2522%2B%2522orientation%2522%2B%2522video%2522%2B%2522quality%2522%2B%2522region%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,503,request failure
+patents-ps5,https://patents.google.com/xhr/query?url=q%3D%2522viewport%2522%2B%2522versions%2522%2B%2522panoramic%2Bvideo%2522%2Bstreaming%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps53,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522video%2522%2B%2522saliency%2Bmap%2522%2B%2522quantization%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,503,request failure
+patents-ps54,https://patents.google.com/xhr/query?url=q%3DTI%253D%2528%2522panoramic%2Bvideo%2522%2B%2522encoding%2522%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,503,request failure
+patents-ps55,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522saliency%2Bmap%2522%2B%2522quantization%2Bparameter%2522%2Bencoding%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,503,request failure
+patents-ps56,https://patents.google.com/xhr/query?url=q%3DCL%253D%2528%2522saliency%2522%2B%2522quantization%2Bparameters%2522%2Bencoding%2529%26country%3DUS%26num%3D25&exp=,2026-12-18,503,request failure
+patents-ps6,https://patents.google.com/xhr/query?url=q%3D%2522viewport%2522%2B%2522previous%2Bviewers%2522%2B360%2Bvideo%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps60,https://www.bing.com/search?q=%22saliency%22+%22quantization%22+patent+video+coding+site%3Apatents.google.com,2026-12-18,200,lookup
+patents-ps61,https://www.google.com/search?q=%22saliency%22+%22quantization%22+patent+video+coding+site%3Apatents.google.com,2026-12-18,200,lookup
+patents-ps62,https://www.google.com/search?gbv=1&q=%22saliency%22+%22quantization%22+patent+video+coding+site%3Apatents.google.com,2026-12-18,200,lookup
+patents-ps7,https://patents.google.com/xhr/query?url=q%3D%2522prefetching%2522%2B%2522branching%2522%2Binteractive%2Bvideo%26country%3DUS%26num%3D25&exp=,2026-12-18,200,lookup
+patents-ps8,https://patents.google.com/patent/US9781356B1/en,2026-12-18,429,BLOCKED
+patents-ps9,https://patents.google.com/patent/US10841566B2/en,2026-12-18,429,BLOCKED
+viewport-agg,https://arxiv.org/pdf/1812.07277,2026-12-18,200,lookup
+viewport-audio,https://arxiv.org/pdf/2601.02629,2026-12-18,200,lookup
+viewport-bi3,https://www.bing.com/search?q=%22quality+emphasized+regions%22+video,2026-12-18,200,lookup
+viewport-bi4,https://www.bing.com/search?q=%22360%22+facebook+pyramid+video+streaming+engineering,2026-12-18,200,lookup
+viewport-branch,https://liu.diva-portal.org/smash/get/diva2:975228/FULLTEXT03,2026-12-18,200,lookup
+viewport-budget,https://www.ijcai.org/proceedings/2024/0680.pdf,2026-12-18,200,lookup
+viewport-cluster,https://arxiv.org/pdf/1811.05185,2026-12-18,200,lookup
+viewport-erp,https://arxiv.org/pdf/2512.20093,2026-12-18,200,lookup
+viewport-fb,https://engineering.fb.com/2016/01/21/virtual-reality/next-generation-video-encoding-techniques-for-360-video-and-vr/,2026-12-18,200,lookup
+viewport-fb2,https://engineering.fb.com/2017/02/22/virtual-reality/enhancing-high-resolution-360-streaming-with-view-prediction/,2026-12-18,404,HTTP 404
+viewport-fb3,https://engineering.fb.com/2015/10/15/virtual-reality/under-the-hood-building-360-video/,2026-12-18,200,lookup
+viewport-ffadd,https://ffmpeg.org/ffmpeg-filters.html,2026-12-18,200,lookup
+viewport-fov,https://arxiv.org/pdf/2201.12525,2026-12-18,200,lookup
+viewport-interactive,https://arxiv.org/pdf/2403.11155,2026-12-18,200,lookup
+viewport-kva,https://raw.githubusercontent.com/ultravideo/kvazaar/master/README.md,2026-12-18,200,lookup
+viewport-kva232,https://raw.githubusercontent.com/ultravideo/kvazaar/v2.3.2/README.md,2026-12-18,200,lookup
+viewport-kvrel,https://api.github.com/repos/ultravideo/kvazaar/releases/latest,2026-12-18,200,lookup
+viewport-kvweb,https://github.com/ultravideo/kvazaar/releases/tag/v2.3.2,2026-12-18,200,lookup
+viewport-lauv,https://dl.acm.org/doi/pdf/10.1145/3793853.3795754,2026-12-18,403,BLOCKED
+viewport-live,https://arxiv.org/pdf/2403.02693,2026-12-18,200,lookup
+viewport-mm,https://hal.science/hal-01767558v1/file/OptimalQers_ACM_MM.pdf,2026-12-18,403,BLOCKED
+viewport-mmacm,https://dl.acm.org/doi/10.1145/3123266.3123372,2026-12-18,403,BLOCKED
+viewport-multi,https://www.nature.com/articles/s41598-025-16011-7,2026-12-18,200,lookup
+viewport-multitab1,https://www.nature.com/articles/s41598-025-16011-7/tables/1,2026-12-18,200,lookup
+viewport-multitab3,https://www.nature.com/articles/s41598-025-16011-7/tables/3,2026-12-18,200,lookup
+viewport-oa1,https://api.openalex.org/works?search=%22360%22+%22quality+emphasized+regions%22,2026-12-18,200,lookup
+viewport-oa10,https://api.openalex.org/works?search=%22viewport-adaptive%22+%22quality+emphasized%22+360+Corbillon,2026-12-18,200,lookup
+viewport-oa11,https://api.openalex.org/works?search=%22360%22+%22viewport+prediction%22+%22other+users%22+trajectories,2026-12-18,200,lookup
+viewport-oa12,https://api.openalex.org/works?search=%22360%22+%22quality-emphasized%22+%22projection%22+Equirectangular,2026-12-18,200,lookup
+viewport-oa13,https://api.openalex.org/works?search=%22collaborative%22+360+video+viewport+prediction+%22other+users%22&filter=from_publication_date:2025-01-01,2026-12-18,200,lookup
+viewport-oa14,https://api.openalex.org/works?search=%22head+movement%22+prediction+%22360%22+%22historical%22+cross-user&filter=from_publication_date:2025-01-01,2026-12-18,200,lookup
+viewport-oa15,https://api.openalex.org/works?search=%22branching%22+video+%22prefetch%22+user+interaction+streaming&filter=from_publication_date:2025-01-01,2026-12-18,200,lookup
+viewport-oa16,https://api.openalex.org/works?search=%22spatially+varying%22+quantization+360+video+saliency+adaptive+bitrate+coding&filter=from_publication_date:2025-01-01,2026-12-18,200,lookup
+viewport-oa17,https://api.openalex.org/works?search=%22branching+video%22+streaming+prefetching,2026-12-18,200,lookup
+viewport-oa18,https://api.openalex.org/works?search=%22interactive%22+%22branched+video%22+playback+prefetch+DASH,2026-12-18,200,lookup
+viewport-oa19,https://api.openalex.org/works?search=%22360%22+%22cross-user%22+%22viewport+prediction%22+streaming+history,2026-12-18,200,lookup
+viewport-oa2,https://api.openalex.org/works?search=%22360+video%22+%22quality+maps%22+streaming,2026-12-18,200,lookup
+viewport-oa20,https://api.openalex.org/works?search=%22360%22+%22saliency%22+%22HEVC%22+bitrate+savings+attention+adaptive+QP,2026-12-18,200,lookup
+viewport-oa21,https://api.openalex.org/works?search=%22equirectangular%22+%22360+video+coding%22+%22saliency%22+rate+distortion+adaptive,2026-12-18,200,lookup
+viewport-oa22,https://api.openalex.org/works?search=%22360-degree+video+coding%22+saliency+HEVC+perceptual,2026-12-18,200,lookup
+viewport-oa23,https://api.openalex.org/works?search=%22viewport+adaptive%22+%22HEVC%22+360+video+quantization+saliency,2026-12-18,200,lookup
+viewport-oa24,https://api.openalex.org/works?search=%22360%22+%22equirectangular%22+latitude+QP+adaptive+HEVC+VVC+quantization+maps,2026-12-18,200,lookup
+viewport-oa25,https://api.openalex.org/works?search=%22360%22+%22guided+tour%22+%22viewport+prediction%22+prefetch+%22DASH%22,2026-12-18,200,lookup
+viewport-oa26,https://api.openalex.org/works?search=%22quality+emphasized%22+%22360%22+%22training%22+%22viewport+prediction%22+cue+maps,2026-12-18,200,lookup
+viewport-oa27,https://api.openalex.org/works?search=%22guided%22+%22360%22+adaptive+streaming+%22author%22+%22viewport+prediction%22+%22DASH%22+branching,2026-12-18,200,lookup
+viewport-oa28,https://api.openalex.org/works?search=%22360%22+%22viewport+prediction%22+%22prefetch%22+%22head+movement%22+%22guided+tour%22,2026-12-18,200,lookup
+viewport-oa29,https://api.openalex.org/works?search=%22360%22+%22viewport+adaptive%22+%22equirectangular%22+%22training%22+%22Meta+Quest+3%22,2026-12-18,200,lookup
+viewport-oa3,https://api.openalex.org/works?search=%22360%22+%22viewport+prediction%22+history+saliency,2026-12-18,200,lookup
+viewport-oa30,https://api.openalex.org/works?search=%22360%22+%22interactive+video%22+%22branched%22+%22DASH%22+%22viewport+prediction%22+prefetching,2026-12-18,200,lookup
+viewport-oa31,https://api.openalex.org/works?search=%22viewport%22+%22quantization%22+%22guided+tours%22+%22360-degree+video%22+adaptive,2026-12-18,200,lookup
+viewport-oa32,https://api.openalex.org/works?search=%22viewport%22+%22360%C2%B0%22+%22guided+tours%22+prior+trajectories+DASH+%22bitrate%22+,2026-12-18,200,lookup
+viewport-oa4,https://api.openalex.org/works?search=%22360+video%22+%22guidance%22+cues+attention,2026-12-18,200,lookup
+viewport-oa5,https://api.openalex.org/works?search=%22viewport-adaptive%22+%22QER%22&filter=from_publication_date:2025-01-01,2026-12-18,200,lookup
+viewport-oa6,https://api.openalex.org/works?search=%22360%22+%22viewport+prediction%22+%22historical%22+cross-user&filter=from_publication_date:2025-01-01,2026-12-18,200,lookup
+viewport-oa7,https://api.openalex.org/works?search=%22360%22+%22transcoding%22+saliency+bitrate+quality+%22region+of+interest%22&filter=from_publication_date:2025-01-01,2026-12-18,200,lookup
+viewport-oa8,https://api.openalex.org/works?search=%22360%22+%22viewport+prediction%22+%22saliency%22+head+motion&filter=from_publication_date:2025-01-01,2026-12-18,200,lookup
+viewport-oa9,https://api.openalex.org/works?search=%22viewport-adaptive+navigable+360%22,2026-12-18,200,lookup
+viewport-optical,https://ieeexplore.ieee.org/ielx7/6287639/6514899/09940241.pdf,2026-12-18,418,request failure
+viewport-predict,https://biblio.ugent.be/publication/8627946/file/8627948.pdf,2026-12-18,200,lookup
+viewport-qer,https://arxiv.org/pdf/1609.08042,2026-12-18,200,lookup
+viewport-qers,https://imt-atlantique.hal.science/hal-01896283/document,2026-12-18,403,BLOCKED
+viewport-rd,https://arxiv.org/pdf/1803.08177,2026-12-18,200,lookup
+viewport-rel,https://raw.githubusercontent.com/ultravideo/kvazaar/v2.3.2/src/encoder.c,2026-12-18,200,lookup
+viewport-roi,https://www.mdpi.com/1099-4300/27/7/674,2026-12-18,200,lookup
+viewport-sal,https://arxiv.org/pdf/2611.21532,2026-12-18,200,lookup
+viewport-sem,https://arxiv.org/pdf/2603.20999,2026-12-18,200,lookup
+viewport-tour,https://arxiv.org/pdf/2206.02367,2026-12-18,200,lookup
+viewport-trans,https://arxiv.org/pdf/1910.02397,2026-12-18,200,lookup
+viewport-user,https://www.ewadirect.com/journal/aei/article/view/24025/pdf,2026-12-18,200,lookup
+viewport-x265,https://www.ffmpeg.org/doxygen/trunk/libx265_8c_source.html,2026-12-18,200,lookup
+viewport-x2658,https://ffmpeg.org/doxygen/8.0/libx265_8c_source.html,2026-12-18,200,lookup
+web-MaryOculus.webm,https://threejs.org/examples/textures/MaryOculus.webm,2026-12-18,200,lookup
+web-ama,https://developer.android.com/reference/androidx/media3/exoplayer/dash/DefaultDashChunkSource,2026-12-18,200,lookup
+web-ap,https://developer.android.com/reference/androidx/media3/exoplayer/offline/DownloadRequest,2026-12-18,200,lookup
+web-ap3,https://developer.android.com/media/media3/exoplayer/selecting-codecs,2026-12-18,404,HTTP 404
+web-b1,https://www.bing.com/search?q=ffmpeg+x265+region+of+interest+addroi+quantOffsets,2026-12-18,200,lookup
+web-b7,https://developer.android.com/reference/androidx/media3/exoplayer/dash/manifest/Representation,2026-12-18,200,lookup
+web-br1,https://liu.diva-portal.org/smash/get/diva2:975228/FULLTEXT03,2026-12-18,200,lookup
+web-br2,https://dl.acm.org/doi/10.1145/2647868.2654951,2026-12-18,403,BLOCKED
+web-br3,https://dl.acm.org/doi/pdf/10.1145/3474085.3475308,2026-12-18,403,BLOCKED
+web-br4,https://api.crossref.org/works/10.1145/2647868.2654951,2026-12-18,200,lookup
+web-cb,https://cloud.google.com/batch/docs/create-run-job-gpus,2026-12-18,200,lookup
+web-cd,https://docs.cloud.google.com/cdn/docs/logging,2026-12-18,200,lookup
+web-cv,https://www.w3.org/TR/media-source-2/,2026-12-18,200,lookup
+web-d1,https://html.duckduckgo.com/html/?q=ffmpeg+x265+region+of+interest+addroi+quantOffsets,2026-12-18,202,BLOCKED
+web-dash,https://developer.android.com/media/media3/exoplayer/dash,2026-12-18,200,lookup
+web-de,https://www.bing.com/search?q=%22360-degree+video%22+region+of+interest+encoding+quantization+2025+quality,2026-12-18,200,lookup
+web-dis,https://arxiv.org/pdf/2608.28689,2026-12-18,200,lookup
+web-down,https://developer.android.com/media/media3/exoplayer/downloading-media,2026-12-18,200,lookup
+web-ds,https://www.bing.com/search?q=%22360%22+equirectangular+360+video+dataset+.mp4+download+4K+coding+360+video+ODV,2026-12-18,200,lookup
+web-ff,https://ffmpeg.org/doxygen/7.1/libx265_8c_source.html,2026-12-18,200,lookup
+web-ff2,https://ffmpeg.org/ffmpeg-filters.html,2026-12-18,200,lookup
+web-ff3,https://ffmpeg.org/doxygen/7.1/vf__addroi_8c_source.html,2026-12-18,200,lookup
+web-g1,https://www.google.com/search?q=ffmpeg+x265+region+of+interest+addroi+quantOffsets,2026-12-18,200,lookup
+web-gs,https://raw.githubusercontent.com/SnapdragonStudios/snapdragon-gsr/d926f074bcb9d714e179f1ce0fcb9ee2eeb5074e/sgsr/v2/README.md,2026-12-18,200,lookup
+web-gss,https://raw.githubusercontent.com/SnapdragonStudios/snapdragon-gsr/d926f074bcb9d714e179f1ce0fcb9ee2eeb5074e/README.md,2026-12-18,200,lookup
+web-id,https://www.usenix.org/conference/usenixsecurity23/presentation/nair,2026-12-18,200,lookup
+web-id1,https://www.usenix.org/conference/usenixsecurity23/presentation/nair-identification,2026-12-18,200,lookup
+web-id2,https://arxiv.org/abs/2302.08927,2026-12-18,200,lookup
+web-lg,https://docs.cloud.google.com/logging/docs/reference/v2/rest/v2/LogEntry,2026-12-18,200,lookup
+web-li,https://api.openalex.org/works?search=360%20region%20of%20interest%20video%20encoding%20equirectangular&filter=from_publication_date:2025-01-01&per_page=12,2026-12-18,200,lookup
+web-li2,https://api.openalex.org/works?search=360%20video%20streaming%20viewport%20navigation%20guidance%20prefetching&filter=from_publication_date:2025-01-01&per_page=12,2026-12-18,200,lookup
+web-mc,https://www.w3.org/TR/media-capabilities/,2026-12-18,200,lookup
+web-me,https://developer.android.com/media/media3/exoplayer/supported-formats,2026-12-18,200,lookup
+web-mec,https://developer.android.com/reference/androidx/media3/exoplayer/trackselection/AdaptiveTrackSelection,2026-12-18,200,lookup
+web-mit,https://api.github.com/repos/mrdoob/three.js/commits?path=examples/textures/MaryOculus.webm&per_page=1,2026-12-18,200,lookup
+web-ms,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-changelog/,2026-12-18,404,HTTP 404
+web-mx,https://www.w3.org/TR/webxrlayers-1/,2026-12-18,200,lookup
+web-nas,https://www.bing.com/search?q=site%3Asvs.gsfc.nasa.gov+360+equirectangular+vr+4k+mp4+NASA,2026-12-18,200,lookup
+web-nh,https://developer.android.com/media/media3/exoplayer/network-stacks,2026-12-18,200,lookup
+web-p1,https://api.crossref.org/works?query.title=interactive%20branched%20video%20streaming%20prefetch&rows=5,2026-12-18,200,lookup
+web-p10,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-custom-panels/,2026-12-18,404,HTTP 404
+web-p11,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-media/,2026-12-18,404,HTTP 404
+web-p12,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-intro-video/,2026-12-18,404,HTTP 404
+web-p13,https://svs.gsfc.nasa.gov/gallery/360-degree-videos/,2026-12-18,200,lookup
+web-p14,https://svs.gsfc.nasa.gov/gallery/360videos/,2026-12-18,200,lookup
+web-p15,https://svs.gsfc.nasa.gov/gallery/,2026-12-18,200,lookup
+web-p16,https://developer.android.com/media/media3/exoplayer/preloading-media/preloadmanager/concepts,2026-12-18,200,lookup
+web-p2,https://api.openalex.org/works?search=interactive%20branched%20video%20streaming&per_page=5,2026-12-18,200,lookup
+web-p3,https://dblp.org/search/publ/api?q=branched%20video&format=json,2026-12-18,202,BLOCKED
+web-p4,https://search.yahoo.com/search?p=%22branched+video%22+streaming,2026-12-18,503,request failure
+web-p5,https://www.ida.liu.se/~nikca89/,2026-12-18,503,request failure
+web-p6,https://www.ida.liu.se/~nikca89/publications.html,2026-12-18,503,request failure
+web-p7,https://www.ida.liu.se/~nikca89/papers.shtml,2026-12-18,503,request failure
+web-p8,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-panels/,2026-12-18,404,HTTP 404
+web-p9,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-samples/,2026-12-18,404,HTTP 404
+web-pano.webm,https://threejs.org/examples/textures/pano.webm,2026-12-18,200,lookup
+web-pc,https://developer.playcanvas.com/user-manual/gaussian-splatting/formats/,2026-12-18,200,lookup
+web-pr,https://www.bing.com/search?q=%22branching+video%22+prefetch+probability+streaming+video+seamless+MPEG+DASH+prefetch+interactive+narrative,2026-12-18,200,lookup
+web-pre,https://developer.android.com/media/media3/exoplayer/preloading-media/preloadmanager,2026-12-18,200,lookup
+web-retry,https://liu.diva-portal.org/smash/get/diva2:975228/FULLTEXT03,2026-12-18,000,request failure
+web-sdk,https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-media-player/,2026-12-18,404,HTTP 404
+web-sol,https://developer.android.com/reference/androidx/media3/datasource/cache/CacheKeyFactory,2026-12-18,200,lookup
+web-sp,https://raw.githubusercontent.com/meta-quest/Meta-Spatial-SDK-Samples/a969b72da007e008eae92e1327130314e16cb7d9/SplatSample/README.md,2026-12-18,200,lookup
+web-splat,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-gaussian-splatting/,2026-12-18,404,HTTP 404
+web-splat2,https://developers.meta.com/vr/documentation/android-apps/spatial-sdk/spatial-sdk-splat/,2026-12-18,404,HTTP 404
+web-src,https://developer.android.com/reference/androidx/media3/exoplayer/trackselection/ExoTrackSelection,2026-12-18,200,lookup
+web-ss,https://docs.cloud.google.com/cdn/docs/using-signed-urls,2026-12-18,200,lookup
+web-sx,https://api.github.com/repos/meta-quest/Meta-Spatial-SDK-Samples/commits/a969b72da007e008eae92e1327130314e16cb7d9,2026-12-18,200,lookup
+web-t1,https://threejs.org/examples/webgl_video_panorama_equirectangular.html,2026-12-18,200,lookup
+web-t2,https://threejs.org/examples/webxr_vr_video.html,2026-12-18,200,lookup
+web-t3,https://immersive-web.github.io/webxr-samples/layers-samples/eqrt-video.html,2026-12-18,200,lookup
+web-t4,https://developers.google.com/vr/concepts/vrview-web,2026-12-18,200,lookup
+web-thesis,https://liu.diva-portal.org/smash/record.jsf?pid=diva2:975228,2026-12-18,200,lookup
+web-thesis2,https://doi.org/10.3384/lic.diva-131030,2026-12-18,200,lookup
+web-thesis3,https://www.diva-portal.org/smash/get/diva2:975228/FULLTEXT03.pdf,2026-12-18,000,request failure
+web-tit,https://api.github.com/repos/mrdoob/three.js/commits?path=examples/textures/pano.webm&per_page=1,2026-12-18,200,lookup
+web-tr,https://developer.android.com/media/media3/exoplayer/track-selection,2026-12-18,200,lookup
+web-vco,https://developer.android.com/reference/android/media/MediaCodecInfo.VideoCapabilities,2026-12-18,200,lookup
+web-vid,https://developer.android.com/media/optimize/performance/measure,2026-12-18,200,lookup
